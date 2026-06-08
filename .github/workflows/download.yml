@@ -8,7 +8,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Pull From Docker Hub
-        run: docker pull futurehouse/bixbench:aviary-notebook-env
+        run: docker pull --platform linux/arm64 futurehouse/bixbench:aviary-notebook-env
 
       - name: Save To Tarball
         run: docker save -o bixbench.tar futurehouse/bixbench:aviary-notebook-env
