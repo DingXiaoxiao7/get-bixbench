@@ -8,10 +8,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Pull From Docker Hub
-        run: docker pull futurehouse/bixbench:v1.0
+        run: docker pull futurehouse/bixbench:aviary-notebook-env
 
       - name: Save To Tarball
-        run: docker save -o bixbench.tar futurehouse/bixbench:v1.0
+        run: docker save -o bixbench.tar futurehouse/bixbench:aviary-notebook-env
 
       - name: Upload To Web Page
         uses: actions/upload-artifact@v4
